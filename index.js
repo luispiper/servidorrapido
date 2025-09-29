@@ -5,12 +5,12 @@ const PORT = 3000;
 
 // Ruta de prueba 1
 app.get("/", (req, res) => {
-  res.send("Hola, este es el servidor Express 🚀");
+  res.send("Hola, este es el servidorrapido");
 });
 
 // Ruta de prueba 2
 app.get("/about", (req, res) => {
-  res.send("Esta es la ruta About, funcionando correctamente ✅");
+  res.send("Esta es la ruta About, funcionando de forma correcta");
 });
 
 // Iniciar servidor
